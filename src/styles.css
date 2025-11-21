@@ -1,0 +1,5 @@
+:root {
+  --bg: #f3f4f6;
+}
+html,body,#root { height:100%; margin:0; background:var(--bg); }
+.app-root { padding:18px; min-height:100vh; box-sizing:border-box; }
